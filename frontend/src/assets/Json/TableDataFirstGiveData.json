@@ -1,0 +1,32 @@
+[
+  {
+    "topic": "Employee Compensation",
+    "chunk": "Some states require employee and employer (EE/ER) contributions to a disability insurance fund for payment of SDI benefits. \nCity or Local Income Tax is a withholding tax deducted from an employee's wages as required by a city or local jurisdiction. The amount of withholding varies with the amount of earnings, frequency of pay, and tax elections \n5. & 6. Deduction\nAn amount subtracted from an employee's paycheck. These can be taken pre-tax or post tax depending on the type of deduction.",
+    "question": "What is City or Local Income Tax?",
+    "groundtruth": "A withholding tax deducted from an employee's wages as required by a city or local jurisdiction."
+  },
+  {
+    "topic": "Employee Compensation",
+    "chunk": "Some states require employee and employer (EE/ER) contributions to a disability insurance fund for payment of SDI benefits. \nCity or Local Income Tax is a withholding tax deducted from an employee's wages as required by a city or local jurisdiction. The amount of withholding varies with the amount of earnings, frequency of pay, and tax elections \n5. & 6. Deduction\nAn amount subtracted from an employee's paycheck. These can be taken pre-tax or post tax depending on the type of deduction.",
+    "question": "What is Disposable Income?",
+    "groundtruth": "Earnings minus deductions required by law to be withheld."
+  },
+  {
+    "topic": "Deferred Compensation Plans",
+    "chunk": "Some states require employee and employer (EE/ER) contributions to a disability insurance fund for payment of SDI benefits. \nCity or Local Income Tax is a withholding tax deducted from an employee's wages as required by a city or local jurisdiction. The amount of withholding varies with the amount of earnings, frequency of pay, and tax elections \n5. & 6. Deduction\nAn amount subtracted from an employee's paycheck. These can be taken pre-tax or post tax depending on the type of deduction.",
+    "question": "What is Deductions?",
+    "groundtruth": "An amount that is or may be subtracted from an employee's paycheck."
+  },
+  {
+    "topic": "Deferred Compensation Plans",
+    "chunk": "Some states require employee and employer (EE/ER) contributions to a disability insurance fund for payment of SDI benefits. \nCity or Local Income Tax is a withholding tax deducted from an employee's wages as required by a city or local jurisdiction. The amount of withholding varies with the amount of earnings, frequency of pay, and tax elections \n5. & 6. Deduction\nAn amount subtracted from an employee's paycheck. These can be taken pre-tax or post tax depending on the type of deduction.",
+    "question": "What is Deferred Compensation Plan?",
+    "groundtruth": "Deferred compensation plans are employee benefit plans, authorized by various Internal Revenue Code Sections, under which employees may contribute a percentage of wages to tax deferred savings plans rather than receive the amounts as current compensation."
+  },
+  {
+    "topic": "Deferred Compensation Plans",
+    "chunk": "Some states require employee and employer (EE/ER) contributions to a disability insurance fund for payment of SDI benefits. \nCity or Local Income Tax is a withholding tax deducted from an employee's wages as required by a city or local jurisdiction. The amount of withholding varies with the amount of earnings, frequency of pay, and tax elections \n5. & 6. Deduction\nAn amount subtracted from an employee's paycheck. These can be taken pre-tax or post tax depending on the type of deduction.",
+    "question": "What is Child Support Withholding?",
+    "groundtruth": "The process of withholding amounts from an employee’s compensation to satisfy a child support order from a court or state child welfare administrative agency."
+  }
+]

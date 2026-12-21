@@ -1,0 +1,26 @@
+openai:
+  OPENAI_API_KEY: ''
+  OPENAI_API_BASE: ''
+  OPENAI_ORGANIZATION: ''
+
+azure:
+  AZURE_OPENAI_API_KEY: ''
+  AZURE_OPENAI_ENDPOINT: ''
+  OPENAI_API_VERSION: ''
+
+google:
+  GOOGLE_API_KEY: ''
+
+anthropic_vertex:
+  PROJECT_ID: ''
+  REGION: ''
+
+anthropic:
+  ANTHROPIC_KEY: ''
+
+oracle:
+  SERVICE_ENDPOINT: ''
+  COMPARTMENT_ID: ''
+
+ollama:
+  HOST: 'http://localhost:11434'

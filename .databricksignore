@@ -1,0 +1,29 @@
+# Exclude non-essential directories to keep deployment snapshot under file limit
+.git
+.github
+tests
+docs
+cli
+scripts
+# frontend/src, frontend/public, frontend/package.json and frontend/vite.config.js
+# must ship: the root package.json build script rebuilds frontend/dist on deploy.
+frontend/node_modules
+frontend/.env
+frontend/.gitignore
+frontend/eslint.config.js
+frontend/README.md
+node_modules
+__pycache__
+*.pyc
+.claude-flow
+.claude
+.swarm
+.mcp.json
+CLAUDE.md
+req_test.txt
+requirements.in
+requirements_original.txt
+seal-acl.md
+README.md
+.env.example
+ruvector.db

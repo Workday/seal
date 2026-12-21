@@ -1,0 +1,8 @@
+[project]
+name = "seal-eval-platform"
+version = "0.1.0"
+description = "Systematic Evaluation and Analysis for LLMs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "SEAL contributors" }]

@@ -1,0 +1,28 @@
+SEAL Evaluation Platform - Sample Test Document
+
+This document is used for end-to-end testing of the SEAL evaluation platform.
+
+Section 1: Overview
+The SEAL platform provides automated evaluation of language model outputs. It supports
+multiple evaluation types including accuracy, toxicity, and bias detection.
+
+Section 2: Ground Truth Generation
+Ground truth question-answer pairs can be generated using three methods:
+1. LLM-based generation using large language models
+2. Rule-based generation using predefined templates
+3. Graph-based generation using knowledge graph analytics
+
+Section 3: Evaluation Process
+Evaluations compare target system responses against ground truth data. The platform
+supports multiple target systems and can run individual evaluations or evaluation suites.
+
+Section 4: Reporting
+The platform generates comprehensive reports including accuracy metrics, coverage analysis,
+and quality assessments. Reports can be generated for individual evaluations or across suites.
+
+Section 5: Key Concepts
+- Collection: A group of documents on a specific topic
+- Question Set: Generated Q&A pairs from a collection
+- Evaluation: A comparison of target system responses against ground truth
+- Suite: A group of evaluations that can be run together
+- Target System: The AI system being evaluated (e.g., WEX, Aisera, PnP, CX)

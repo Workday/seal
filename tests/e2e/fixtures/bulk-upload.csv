@@ -1,0 +1,6 @@
+question,answer,topic,question_type
+What is the SEAL platform?,An automated evaluation platform for language model outputs,SEAL Overview,LLM
+What evaluation types are supported?,Accuracy Toxicity and Bias detection,Evaluation Types,LLM
+How is ground truth generated?,Using LLM-based Rule-based or Graph-based methods,Ground Truth,LLM
+What is an evaluation suite?,A group of evaluations that can be run together,Suites,LLM
+What target systems are supported?,WEX Aisera PnP and CX,Target Systems,LLM

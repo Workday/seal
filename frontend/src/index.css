@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+.hotTableWrapper ::-webkit-scrollbar {
+  width: 5px;
+  height: 8px;
+}
+
+.hotTableWrapper ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.hotTableWrapper ::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.hotTableWrapper ::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.dropzoneStyle {
+  background-color: #ffffff0d;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="100%" height="100%" fill="none" stroke="gray" stroke-width="2" stroke-dasharray="6,14" stroke-linecap="square" rx="10" ry="10" /></svg>');
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: rgb(0 0 0 / 12%) 0px 0px 32px -13px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 35vh;
+  text-align: center;
+  margin: 22px 5px 5px 5px;
+}

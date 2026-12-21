@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seal-eval"
+version = "0.1.0"
+description = "CI-friendly CLI for SEAL evaluation suites (ADR-024 Phase 1)"
+requires-python = ">=3.9"
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[project.scripts]
+seal-eval = "seal_eval.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["seal_eval*"]

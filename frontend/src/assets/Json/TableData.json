@@ -1,0 +1,125 @@
+[
+
+    {
+ 
+       "collection_id":"collection_1",
+ 
+       "file_id":"1234",
+ 
+       "file_name":"us_pay_slip.txt",
+ 
+       "question_set_id":"QS20250424192102",
+ 
+       "topic_name":"Employee Benefits",
+ 
+       "question":"What factors affect the amount of City or Local Income Tax withholding",
+ 
+       "groundtruth":"The amount of earnings, frequency of pay, number of claimed exemptions, and marital status.",
+ 
+       "creation_date":"2025-04-24T19:21:02"
+ 
+    },
+ 
+    {
+ 
+       "collection_id":"collection_1",
+ 
+       "file_id":"1234",
+ 
+       "file_name":"us_pay_slip.txt",
+ 
+       "question_set_id":"QS20250424192102",
+ 
+       "topic_name":"Employee Benefits",
+ 
+       "question":"What is a Commission",
+ 
+       "groundtruth":"Compensation received by an employee for services performed. Commissions are paid based on a percentage of sales made or a fixed amount per sale.",
+ 
+       "creation_date":"2025-04-24T19:21:02"
+ 
+    },
+ 
+    {
+ 
+       "collection_id":"collection_2",
+ 
+       "file_id":"12345",
+ 
+       "file_name":"us_pay.txt",
+ 
+       "question_set_id":"QS20250423192102",
+ 
+       "topic_name":"Employee Benefits",
+ 
+       "question":"What is a Deduction",
+ 
+       "groundtruth":"An amount that is or may be subtracted from an employee's paycheck.",
+ 
+       "creation_date":"2025-04-23T19:21:02"
+ 
+    },
+ 
+    {
+ 
+       "collection_id":"collection_3",
+ 
+       "file_id":"12",
+ 
+       "file_name":" sample.txt",
+ 
+       "question_set_id":"QS20250425192102",
+ 
+       "topic_name":"Deferred Compensation",
+ 
+       "question":"What may be applied to state supplemental withholding rates?",
+ 
+       "groundtruth":"Rates as allowable",
+ 
+       "creation_date":"2025-04-25T19:21:02"
+ 
+    },
+ 
+    {
+ 
+       "collection_id":"collection_3",
+ 
+       "file_id":"12",
+ 
+       "file_name":"sample.txt",
+ 
+       "question_set_id":"QS20250425192102",
+ 
+       "topic_name":"Deferred Compensation",
+ 
+       "question":"What is required by law to be reported on a W-2 for ESPP?",
+ 
+       "groundtruth":"Any ordinary income realized in connection with participation in the ESPP",
+ 
+       "creation_date":"2025-04-25T19:21:02"
+ 
+    },
+ 
+    {
+ 
+       "collection_id":"collection_2",
+ 
+       "file_id":"12345",
+ 
+       "file_name":"us_pay.txt",
+ 
+       "question_set_id":"QS20250423192102",
+ 
+       "topic_name":"Deferred Compensation",
+ 
+       "question":"When are RSU's considered earnings?",
+ 
+       "groundtruth":"At the time they are vested",
+ 
+       "creation_date":"2025-04-23T19:21:02"
+ 
+    }
+ 
+ ]
+ 
+  

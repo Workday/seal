@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: seal-postgres
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - seal_pg_data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-seal}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB:-seal_dev}
+    restart: unless-stopped
+
+  # Legacy backend (only needed with SEAL_DB_BACKEND=mongo)
+  mongodb:
+    image: mongo:7
+    container_name: seal-mongodb
+    profiles: ["mongo"]
+    ports:
+      - "27017:27017"
+    volumes:
+      - seal_mongo_data:/data/db
+    environment:
+      MONGO_INITDB_DATABASE: seal_dev
+    restart: unless-stopped
+
+volumes:
+  seal_pg_data:
+  seal_mongo_data:

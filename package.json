@@ -1,0 +1,9 @@
+{
+  "name": "seal-eval-platform-app",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Build hook for Databricks Apps: deploy runs `npm install` + `npm run build` here, which rebuilds frontend/dist from frontend/src. Fail-safe: builds into dist_new and swaps only on success; on failure it prints the log tail to /logz and keeps the committed dist so the deploy still starts. The FastAPI start command stays in app.yaml.",
+  "scripts": {
+    "build": "sh build_frontend.sh"
+  }
+}

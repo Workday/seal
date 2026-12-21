@@ -1,0 +1,26 @@
+# Example seal-eval config. Copy to `.seal-eval.yaml` at your repo root and
+# adjust thresholds before wiring into CI.
+
+seal:
+  base_url: ${SEAL_BASE_URL}            # e.g. https://seal.prod.example.com
+  user: ci-bot.example.invalid           # attribution header (dot notation, Git Custodian safe)
+  api_key_env: SEAL_API_KEY              # optional; bearer token from env
+  timeout_seconds: 900                   # how long we wait for a run to finish
+  poll_interval_seconds: 3.0
+
+evaluation:
+  # Use `id` for deterministic CI runs — `name` lookup requires exactly one match.
+  # id: "65f1a2b3c4d5e6f7a8b9c0d1"
+  name: "nightly-regression"
+
+thresholds:
+  accuracy_correctness_deepeval:
+    min: 0.80
+  answer_relevancy:
+    min: 0.75
+    max_regression: 0.05                 # fail if drops >5% vs baseline
+  hallucination:
+    max: 0.15                            # hallucination is a bad-direction metric
+
+gates:
+  fail_fast: false                       # report all failures (still exit 1 if any)
